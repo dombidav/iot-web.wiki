@@ -1,2 +1,2 @@
 ### [Postman examples](Examples)
-* [Workers](Workers_Postman_Examples)
+* [Workers](Worker_Postman_Examples)
