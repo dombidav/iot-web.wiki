@@ -1,6 +1,6 @@
 ### [Postman examples](Examples)
 * [Worker](Endpoints_worker)
-* [Lock](Lock_Postman_Examples)
+* [Lock](Endpoints_lock)
 * [Device](Device_Postman_Examples)
 * [Log](Log_Postman_Examples)
 * [WorkerGroup](WorkerGroup_Postman_Examples)
