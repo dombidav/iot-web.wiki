@@ -3,6 +3,7 @@ http://iot-web.test/api/lock
 
 #### Response:
 
+```json
 {
     "data": [
         {
@@ -19,13 +20,18 @@ http://iot-web.test/api/lock
                 "5f2d4c6e854500001a0060d8",
                 "5f2d4c6e854500001a0060bd"
             ]
-        }, { [etc.] } }
+        },
+    { }
+ ]
+}
+```
 
 ### II. Get a lock from the database by its Id (GET):
 http://iot-web.test/api/lock/5f2d4c6e854500001a00615c
 
 #### Response:
 
+```json
 {
     "data": {
         "_id": "5f2d4c6e854500001a00615c",
@@ -43,6 +49,7 @@ http://iot-web.test/api/lock/5f2d4c6e854500001a00615c
         ]
     }
 }
+```
 
 
 ### III. Add a new lock to the database (POST):
@@ -50,10 +57,15 @@ http://iot-web.test/api/lock
 
 #### Request:
 
-{ "name" : "A new lock" }
+```json
+{
+ "name" : "A new lock" 
+}
+```
 
 #### Response:
 
+```json
 {
     "data": {
         "name": "A new lock",
@@ -62,16 +74,22 @@ http://iot-web.test/api/lock
         "_id": "5f310f32301c0000270018d4"
     }
 }
+```
 
 ### IV. Edit existing lock by its Id (PUT):
 http://iot-web.test/api/lock/5f310f32301c0000270018d4
 
 #### Request:
 
-{ "name": "Updated name" }
+```json
+{ 
+"name": "Updated name" 
+}
+```
 
 #### Response:
 
+```json
 {
     "data": {
         "_id": "5f310f32301c0000270018d4",
@@ -80,6 +98,7 @@ http://iot-web.test/api/lock/5f310f32301c0000270018d4
         "created_at": "2020-08-10T09:11:14.620000Z"
     }
 }
+```
 
 ### V. Delete the lock with the given Id from the database (DELETE):
 http://iot-web.test/api/lock/5f2d4c6e854500001a00615f
