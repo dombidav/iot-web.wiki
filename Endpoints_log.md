@@ -1,7 +1,7 @@
-#### I. List all the logs from the database (GET): 
+### I. List all the logs from the database (GET): 
 http://iot-web.test/api/log
 
-Response:
+#### Response:
 
  "data": [
         {
@@ -15,10 +15,10 @@ Response:
         },
         { etc. } }
  
-#### II. Get a log from the database by its Id (GET):
+### II. Get a log from the database by its Id (GET):
 http://iot-web.test/api/log/5f2d4c6e854500001a0060da
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -32,10 +32,10 @@ Response:
     }
 
 
-#### III. Add a new log to the database (POST):
+### III. Add a new log to the database (POST):
 http://iot-web.test/api/log
 
-Request:
+#### Request:
 
 {
    "person_id": "5f2d1a127f1b0000880023c0",
@@ -44,7 +44,7 @@ Request:
    "model": "8"
 }
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -59,10 +59,10 @@ Response:
 }
 
 
-#### IV. Edit existing log by its Id (PUT):
+### IV. Edit existing log by its Id (PUT):
 http://iot-web.test/api/log/5f311325301c0000270018d6
 
-Request:
+#### Request:
 
 {
     "person_id": "5f2d1a127f1b000000000000",
@@ -71,7 +71,7 @@ Request:
     "model": "1"
 }
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -86,9 +86,9 @@ Response:
 }
 
 
-#### V. Delete the log with the given Id from the database (DELETE):
+### V. Delete the log with the given Id from the database (DELETE):
 http://iot-web.test/api/log/5f311325301c0000270018d6
 
-Response:
+#### Response:
 
 "Log deleted"
