@@ -2,3 +2,4 @@
 * [Worker](Worker_Postman_Examples)
 * [Lock](Lock_Postman_Examples)
 * [Device](Device_Postman_Examples)
+* [Log](Log_Postman_Examples)
