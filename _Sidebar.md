@@ -1,4 +1,4 @@
-### [Postman examples](Endpoints, examples)
+### Endpoits, examples
 * [Worker](Endpoints_worker)
 * [Lock](Endpoints_lock)
 * [Device](Endpoints_device)
