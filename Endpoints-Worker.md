@@ -3,6 +3,7 @@
 
 #### Response:
 
+```json
 {
     "data": [
         {
@@ -21,12 +22,18 @@
                 "5f2d4c6e854500001a0060d9",
                 "5f2d4c6e854500001a0060bd"
             ]
-        }, { [etc.] } }
+        },
+   { }
+ ]
+ }
+```
+
 ### II. Get a worker from the database by its Id (GET):
 http://iot-web.test/api/worker/5f2d4c6e854500001a00609e
 
 #### Response:
 
+```json
 {
     "data": {
         "_id": "5f2d4c6e854500001a00609e",
@@ -46,16 +53,23 @@ http://iot-web.test/api/worker/5f2d4c6e854500001a00609e
         ]
     }
 }
+```
 
 ### III. Add a new worker to the database (POST):
 http://iot-web.test/api/worker
 
 #### Request:
 
-{ "name" : "Xy", "rfid" : "0000000000000000" }
+```json
+{ 
+"name" : "Xy", 
+"rfid" : "0000000000000000"
+}
+```
 
 #### Response:
 
+```json
 {
     "data": {
         "name": "Xy",
@@ -65,16 +79,22 @@ http://iot-web.test/api/worker
         "_id": "5f310cc4301c0000270018d3"
     }
 }
+```
 
 ### IV. Edit existing worker by its Id (PUT):
 http://iot-web.test/api/worker/5f310cc4301c0000270018d3
 
 #### Request:
 
-{ "name" : "Updated name" }
+```json
+{
+ "name" : "Updated name" 
+}
+```
 
 #### Response:
 
+```json
 {
     "data": {
         "_id": "5f310cc4301c0000270018d3",
@@ -84,12 +104,14 @@ http://iot-web.test/api/worker/5f310cc4301c0000270018d3
         "created_at": "2020-08-10T09:00:52.603000Z"
     }
 }
+```
 
 ### V. Delete the worker with the given Id from the database (DELETE):
 http://iot-web.test/api/worker/5f2d4c6e854500001a0060a0
 
 #### Response:
 
+```json
 {
     "data": {
         "_id": "5f2d4c6e854500001a0060a0",
@@ -104,3 +126,4 @@ http://iot-web.test/api/worker/5f2d4c6e854500001a0060a0
         ]
     }
 }
+```
