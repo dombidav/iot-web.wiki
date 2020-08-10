@@ -2,5 +2,5 @@
 * [Worker](Endpoints_worker)
 * [Lock](Endpoints_lock)
 * [Device](Endpoints_device)
-* [Log](Log_Postman_Examples)
+* [Log](Endpoints_log)
 * [WorkerGroup](WorkerGroup_Postman_Examples)
