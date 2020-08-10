@@ -1,7 +1,7 @@
-#### I. List all the workers from the database (GET): 
+### I. List all the workers from the database (GET): 
  http://iot-web.test/api/worker
 
-Response:
+#### Response:
 
 {
     "data": [
@@ -22,10 +22,10 @@ Response:
                 "5f2d4c6e854500001a0060bd"
             ]
         }, { [etc.] } }
-#### II. Get a worker from the database by its Id (GET):
+### II. Get a worker from the database by its Id (GET):
 http://iot-web.test/api/worker/5f2d4c6e854500001a00609e
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -47,14 +47,14 @@ Response:
     }
 }
 
-#### III. Add a new worker to the database (POST):
+### III. Add a new worker to the database (POST):
 http://iot-web.test/api/worker
 
-Request:
+#### Request:
 
 { "name" : "Xy", "rfid" : "0000000000000000" }
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -66,14 +66,14 @@ Response:
     }
 }
 
-#### IV. Edit existing worker by its Id (PUT):
+### IV. Edit existing worker by its Id (PUT):
 http://iot-web.test/api/worker/5f310cc4301c0000270018d3
 
-Request:
+#### Request:
 
 { "name" : "Updated name" }
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -85,10 +85,10 @@ Response:
     }
 }
 
-#### V. Delete the worker with the given Id from the database (DELETE):
-http://iot-web.test/api/worker/5f2d3f09a2550000fd006313
+### V. Delete the worker with the given Id from the database (DELETE):
+http://iot-web.test/api/worker/5f2d4c6e854500001a0060a0
 
-Response:
+#### Response:
 
 {
     "data": {
