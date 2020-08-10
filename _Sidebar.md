@@ -1,4 +1,4 @@
-### Endpoits, examples
+### Endpoints, examples
 * [Worker](Endpoints_worker)
 * [Lock](Endpoints_lock)
 * [Device](Endpoints_device)
