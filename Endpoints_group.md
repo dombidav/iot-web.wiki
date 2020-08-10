@@ -1,5 +1,5 @@
 ### I. List all the worker groups from the database (GET): 
-http://iot-web.test/api/workergroup
+http://iot-web.test/api/group
 
 #### Response:
 
@@ -23,12 +23,12 @@ http://iot-web.test/api/workergroup
 ```
  
 ### II. Get a worker group from the database by its Id (GET):
-http://iot-web.test/api/workergroup/5f2d1a127f1b0000880023de
+http://iot-web.test/api/group/5f2d1a127f1b0000880023de
 
 #### Response:
 
 ### III. Add a new worker group to the database (POST):
-http://iot-web.test/api/workergroup
+http://iot-web.test/api/group
 
 #### Request:
 
@@ -52,7 +52,7 @@ http://iot-web.test/api/workergroup
 ```
 
 ### IV. Edit existing worker group by its Id (PUT):
-http://iot-web.test/api/workergroup/5f3132cfb652000072000bc3
+http://iot-web.test/api/group/5f3132cfb652000072000bc3
 
 #### Request:
 
@@ -72,10 +72,10 @@ http://iot-web.test/api/workergroup/5f3132cfb652000072000bc3
         "_id": "5f3132cfb652000072000bc3"
     }
 }
-´´
+```
 
 ### V. Delete the worker group with the given Id from the database (DELETE):
-http://iot-web.test/api/workergroup/5f3132cfb652000072000bc3
+http://iot-web.test/api/group/5f3132cfb652000072000bc3
 
 ### VI. Add a lock to a worker group (POST):
 http://iot-web.test/api/authorize/lock
@@ -83,8 +83,46 @@ http://iot-web.test/api/authorize/lock
 #### Request:
 ```json
 {
-    "lock_id" : "5f2d4c6e854500001a00615c",
-    "workergroup_id" : "5f2d4c6e854500001a0060bd"
+    "lock_id" : "5f3116a7005100009f002441",
+    "workergroup_id" : "5f31313d832e00009c002bfe" 
+}
+```
+
+#### Response:
+
+```json
+{
+    "data": {
+        "_id": "5f31313d832e00009c002bfe",
+        "name": "Omnis facilis.",
+        "updated_at": "2020-08-10T11:36:29.412000Z",
+        "created_at": "2020-08-10T11:36:29.412000Z",
+        "worker_ids": [
+            "5f3116d867080000b6005805",
+            "5f311667f82c0000b0007280",
+            "5f31291c46510000350011d6",
+            "5f312a9924000000f0005d71",
+            "5f31291c46510000350011c4",
+            "5f311667f82c0000b0007278",
+            "5f3116a7005100009f0023b2",
+            "5f311667f82c0000b000727c",
+            "5f3116d867080000b60057f8",
+            "5f311667f82c0000b000726f"
+        ],
+        "lock_ids": [
+            "5f3116a7005100009f002458",
+            "5f3116a7005100009f00244a",
+            "5f31313d832e00009c002caf",
+            "5f31313d832e00009c002ca1",
+            "5f3116a7005100009f002442",
+            "5f3116a7005100009f002451",
+            "5f3116a7005100009f002459",
+            "5f3116a7005100009f002450",
+            "5f31313d832e00009c002ca4",
+            "5f31313d832e00009c002ca5",
+            "5f3116a7005100009f002441"
+        ]
+    }
 }
 ```
 
@@ -95,7 +133,43 @@ http://iot-web.test/api/authorize/worker
 
 ```json
 {
-    "worker_id" : "5f2d4c6e854500001a00609e",
-    "workergroup_id" : "5f2d4c6e854500001a0060bd"
+    "worker_id" : "5f311667f82c0000b000726f",
+    "workergroup_id" : "5f31313d832e00009c002bfe"
+}
+```
+#### Response:
+
+```json
+{
+    "data": {
+        "_id": "5f31313d832e00009c002bfe",
+        "name": "Omnis facilis.",
+        "updated_at": "2020-08-10T11:36:29.412000Z",
+        "created_at": "2020-08-10T11:36:29.412000Z",
+        "worker_ids": [
+            "5f3116d867080000b6005805",
+            "5f311667f82c0000b0007280",
+            "5f31291c46510000350011d6",
+            "5f312a9924000000f0005d71",
+            "5f31291c46510000350011c4",
+            "5f311667f82c0000b0007278",
+            "5f3116a7005100009f0023b2",
+            "5f311667f82c0000b000727c",
+            "5f3116d867080000b60057f8",
+            "5f311667f82c0000b000726f"
+        ],
+        "lock_ids": [
+            "5f3116a7005100009f002458",
+            "5f3116a7005100009f00244a",
+            "5f31313d832e00009c002caf",
+            "5f31313d832e00009c002ca1",
+            "5f3116a7005100009f002442",
+            "5f3116a7005100009f002451",
+            "5f3116a7005100009f002459",
+            "5f3116a7005100009f002450",
+            "5f31313d832e00009c002ca4",
+            "5f31313d832e00009c002ca5"
+        ]
+    }
 }
 ```
