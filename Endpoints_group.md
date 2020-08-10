@@ -12,9 +12,11 @@ http://iot-web.test/api/workergroup
 
 #### Request:
 
+```json
 {
     "name" : "New group"
 }
+```
 
 ### IV. Edit existing worker group by its Id (PUT):
 http://iot-web.test/api/workergroup/5f2d1a127f1b0000880023dc
