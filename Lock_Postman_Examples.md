@@ -1,7 +1,7 @@
-#### I. List all the locks from the database (GET): 
+### I. List all the locks from the database (GET): 
 http://iot-web.test/api/lock
 
-Response:
+#### Response:
 
 {
     "data": [
@@ -21,10 +21,10 @@ Response:
             ]
         }, { [etc.] } }
 
-#### II. Get a lock from the database by its Id (GET):
-http://iot-web.test/api/lock/5f2d1a127f1b00008800247c
+### II. Get a lock from the database by its Id (GET):
+http://iot-web.test/api/lock/5f2d4c6e854500001a00615c
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -45,14 +45,14 @@ Response:
 }
 
 
-#### III. Add a new lock to the database (POST):
+### III. Add a new lock to the database (POST):
 http://iot-web.test/api/lock
 
-Request:
+#### Request:
 
 { "name" : "A new lock" }
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -63,14 +63,14 @@ Response:
     }
 }
 
-#### IV. Edit existing lock by its Id (PUT):
+### IV. Edit existing lock by its Id (PUT):
 http://iot-web.test/api/lock/5f310f32301c0000270018d4
 
-Request:
+#### Request:
 
 { "name": "Updated name" }
 
-Response:
+#### Response:
 
 {
     "data": {
@@ -81,9 +81,9 @@ Response:
     }
 }
 
-#### V. Delete the lock with the given Id from the database (DELETE):
+### V. Delete the lock with the given Id from the database (DELETE):
 http://iot-web.test/api/lock/5f2d4c6e854500001a00615f
 
-Response:
+#### Response:
 
 "Lock deleted."
