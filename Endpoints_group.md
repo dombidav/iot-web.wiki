@@ -23,9 +23,45 @@ http://iot-web.test/api/group
 ```
  
 ### II. Get a worker group from the database by its Id (GET):
-http://iot-web.test/api/group/5f2d1a127f1b0000880023de
+http://iot-web.test/api/group/5f31313d832e00009c002bfe
 
 #### Response:
+
+```json
+{
+    "data": {
+        "_id": "5f31313d832e00009c002bfe",
+        "name": "Omnis facilis.",
+        "updated_at": "2020-08-10T11:36:29.412000Z",
+        "created_at": "2020-08-10T11:36:29.412000Z",
+        "worker_ids": [
+            "5f3116d867080000b6005805",
+            "5f311667f82c0000b0007280",
+            "5f31291c46510000350011d6",
+            "5f312a9924000000f0005d71",
+            "5f31291c46510000350011c4",
+            "5f311667f82c0000b0007278",
+            "5f3116a7005100009f0023b2",
+            "5f311667f82c0000b000727c",
+            "5f3116d867080000b60057f8",
+            "5f311667f82c0000b000726f"
+        ],
+        "lock_ids": [
+            "5f3116a7005100009f002458",
+            "5f3116a7005100009f00244a",
+            "5f31313d832e00009c002caf",
+            "5f31313d832e00009c002ca1",
+            "5f3116a7005100009f002442",
+            "5f3116a7005100009f002451",
+            "5f3116a7005100009f002459",
+            "5f3116a7005100009f002450",
+            "5f31313d832e00009c002ca4",
+            "5f31313d832e00009c002ca5",
+            "5f3116a7005100009f002441"
+        ]
+    }
+}
+```
 
 ### III. Add a new worker group to the database (POST):
 http://iot-web.test/api/group
