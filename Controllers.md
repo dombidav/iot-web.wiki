@@ -27,5 +27,3 @@
 - **CRUD** operations: index, show, update, delete
 
 ### WorkerAccessController
-
-- **CRUD** operations: index, show, update, delete
