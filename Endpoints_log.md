@@ -20,20 +20,20 @@ http://iot-web.test/api/log
 ```
  
 ### II. Get a log from the database by its Id (GET):
-http://iot-web.test/api/log/5f2d4c6e854500001a0060da
+http://iot-web.test/api/log/5f3116a7005100009f0023c9
 
 #### Response:
 
 ```json
 {
     "data": {
-        "_id": "5f2d4c6e854500001a0060da",
-        "person_id": "5f2d4c6e854500001a0060b2",
-        "subject_id": "5f2d4c6e854500001a006082",
-        "description": "Ut aut possimus et aut officia. Unde molestias vel natus quaerat error corporis.",
-        "model": 4,
-        "updated_at": "2020-08-07T12:43:26.534000Z",
-        "created_at": "2020-08-07T12:43:26.534000Z"
+        "_id": "5f3116a7005100009f0023c9",
+        "person_id": "5f311667f82c0000b000727a",
+        "subject_id": "5f3116a7005100009f002383",
+        "description": "Sint distinctio mollitia molestias et reiciendis.",
+        "model": 7,
+        "updated_at": "2020-08-10T09:43:03.353000Z",
+        "created_at": "2020-08-10T09:43:03.353000Z"
     }
 }
 ```
