@@ -69,7 +69,7 @@ http://iot-web.test/api/device
 ```
 
 ### IV. Edit existing device by its Id (PUT):
-http://iot-web.test/api/device/5f3111b0301c0000270018d5
+http://iot-web.test/api/device/5f311667f82c0000b0007252
 
 #### Request:
 
@@ -85,7 +85,7 @@ http://iot-web.test/api/device/5f3111b0301c0000270018d5
 ```json
 {
     "data": {
-        "_id": "5f3111b0301c0000270018d5",
+        "_id": "5f311667f82c0000b0007252",
         "name": "An updated name",
         "category": "fan",
         "updated_at": "2020-08-10T09:22:19.131000Z",
