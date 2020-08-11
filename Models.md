@@ -9,10 +9,30 @@
 
 ### Group
 
+**workers**:
+
+**lock**:
+
 ### Lock
+
+**groups**:
 
 ### Log
 
+**user**:
+
+**worker**:
+
+**devices**:
+
 ### User
 
+**logs**:
+
 ### Worker
+
+**rfid**:
+
+**groups**:
+
+**logs**:
