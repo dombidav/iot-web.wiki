@@ -70,7 +70,7 @@ http://iot-web.test/api/log
 
 
 ### IV. Edit existing log by its Id (PUT):
-http://iot-web.test/api/log/5f311325301c0000270018d6
+http://iot-web.test/api/log/5f3116a7005100009f0023ca
 
 #### Request:
 
@@ -88,7 +88,7 @@ http://iot-web.test/api/log/5f311325301c0000270018d6
 ```json
 {
     "data": {
-        "_id": "5f311325301c0000270018d6",
+        "_id": "5f3116a7005100009f0023ca",
         "person_id": "5f2d1a127f1b000000000000",
         "subject_id": "5f2d1a127f1b000000000000",
         "description": "This is an updated description",
