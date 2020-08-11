@@ -26,18 +26,18 @@ http://iot-web.test/api/devices/fan
 ```
  
 ### II. Get a device from the database by its Id (GET):
-http://iot-web.test/api/device/5f2d4c6e854500001a006084
+http://iot-web.test/api/device/5f311667f82c0000b0007265
 
 #### Response:
 
 ```json
 {
     "data": {
-        "_id": "5f2d4c6e854500001a006084",
-        "name": "Facilis odit amet.",
+        "_id": "5f311667f82c0000b0007265",
+        "name": "Eos accusantium et.",
         "category": "fan",
-        "updated_at": "2020-08-07T12:43:26.381000Z",
-        "created_at": "2020-08-07T12:43:26.381000Z"
+        "updated_at": "2020-08-10T09:41:59.809000Z",
+        "created_at": "2020-08-10T09:41:59.809000Z"
     }
 }
 ```
