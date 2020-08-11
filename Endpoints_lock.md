@@ -73,7 +73,7 @@ http://iot-web.test/api/lock
 ```
 
 ### IV. Edit existing lock by its Id (PUT):
-http://iot-web.test/api/lock/5f310f32301c0000270018d4
+http://iot-web.test/api/lock/5f3116a7005100009f002443
 
 #### Request:
 
@@ -88,10 +88,15 @@ http://iot-web.test/api/lock/5f310f32301c0000270018d4
 ```json
 {
     "data": {
-        "_id": "5f310f32301c0000270018d4",
+        "_id": "5f3116a7005100009f002443",
         "name": "Updated name",
-        "updated_at": "2020-08-10T09:12:31.987000Z",
-        "created_at": "2020-08-10T09:11:14.620000Z"
+        "updated_at": "2020-08-11T06:26:06.818000Z",
+        "created_at": "2020-08-10T09:43:03.386000Z",
+        "group_ids": [
+            "5f31313d832e00009c002bff",
+            "5f31313d832e00009c002c14",
+            "5f31313d832e00009c002c18"
+        ]
     }
 }
 ```
