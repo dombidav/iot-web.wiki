@@ -27,25 +27,21 @@ http://iot-web.test/api/lock
 ```
 
 ### II. Get a lock from the database by its Id (GET):
-http://iot-web.test/api/lock/5f2d4c6e854500001a00615c
+http://iot-web.test/api/lock/5f3116a7005100009f002441
 
 #### Response:
 
 ```json
 {
     "data": {
-        "_id": "5f2d4c6e854500001a00615c",
-        "name": "Tempora occaecati.",
-        "updated_at": "2020-08-07T12:43:26.575000Z",
-        "created_at": "2020-08-07T12:43:26.575000Z",
-        "worker_group_ids": [
-            "5f2d4c6e854500001a0060c6",
-            "5f2d4c6e854500001a0060ce",
-            "5f2d4c6e854500001a0060d0",
-            "5f2d4c6e854500001a0060d3",
-            "5f2d4c6e854500001a0060d4",
-            "5f2d4c6e854500001a0060d8",
-            "5f2d4c6e854500001a0060bd"
+        "_id": "5f3116a7005100009f002441",
+        "name": "Nesciunt corporis.",
+        "updated_at": "2020-08-10T09:43:03.385000Z",
+        "created_at": "2020-08-10T09:43:03.385000Z",
+        "group_ids": [
+            "5f31313d832e00009c002c05",
+            "5f31313d832e00009c002c17",
+            "5f31313d832e00009c002bfe"
         ]
     }
 }
