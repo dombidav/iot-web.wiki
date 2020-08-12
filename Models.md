@@ -9,30 +9,30 @@
 
 ### Group
 
-**workers**:
+**workers**: defines a many-to-many relationship between the Group and the Worker
 
-**lock**:
+**locks**: defines a many-to-many relationship between the Group and the Lock
 
 ### Lock
 
-**groups**:
+**groups**: defines a many-to-many relationship between the Lock and the Group
 
 ### Log
 
-**user**:
+**user**: defines a one-to-one relationship between the Log and the User
 
-**worker**:
+**worker**: defines a one-to-one relationship between the Log and the Worker
 
-**devices**:
+**devices**: defines a many-to-many relationship between the Log and the Device
 
 ### User
 
-**logs**:
+**logs**: defines a many-to-many relationship between the User and the Log
 
 ### Worker
 
-**rfid**:
+**rfid**: returns the worker with the given RFID
 
-**groups**:
+**groups**: defines a many-to-many relationship between the Worker and the Group
 
-**logs**:
+**logs**: defines a many-to-many relationship between the Worker and the Group
