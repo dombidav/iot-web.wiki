@@ -1,4 +1,4 @@
-![Database UML](https://github.com/dombidav/iot-web/blob/master/Database.png)
+![Database UML](https://github.com/dombidav/iot-web/blob/master/doc/Database.png)
 
 ```
 Table users{
