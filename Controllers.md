@@ -9,6 +9,8 @@
 
 - **CRUD** operations: index, show, update, delete
 
+- **keepAlive**: sets updated_at field to now, if the Device exists
+
 ### GroupController
 
 - **CRUD** operations: index, show, update, delete
