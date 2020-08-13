@@ -7,6 +7,10 @@
 
 ### Device
 
+- **getAliveUntilAttribute**: gets the Device timeout
+- **getIsAliveAttribute**: checks if the last update for the Device is in the allowed period of time
+- **keepAlive**: sets the updated_at field to now
+
 ### Group
 
 - **workers**: defines a many-to-many relationship between the Group and the Worker
