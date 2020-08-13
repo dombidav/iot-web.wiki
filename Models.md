@@ -8,7 +8,9 @@
 ### Device
 
 - **getAliveUntilAttribute**: gets the Device timeout
+
 - **getIsAliveAttribute**: checks if the last update for the Device is in the allowed period of time
+
 - **keepAlive**: sets the updated_at field to now
 
 ### Group
@@ -20,8 +22,11 @@
 ### Lock
 
 - **groups**: defines a many-to-many relationship between the Lock and the Group
+
 - **getAliveUntilAttribute**: gets the Lock timeout
+
 - **getIsAliveAttribute**:  checks if the last update for the Lock is in the allowed period of time
+
 - **keepAlive**: sets the updated_at field to now
 
 ### Log
