@@ -17,6 +17,7 @@ Table devices{
   name varchar
   category varchar
   properties []
+  timeout int
   created_at timestamp
   updated_at timestamp
 }
@@ -24,6 +25,8 @@ Table devices{
 Table locks{
   id int [pk, increment] 
   name varchar
+  status varchar
+  timeout int
   created_at timestamp
   updated_at timestamp
   worker_group_ids Array[varchar]
