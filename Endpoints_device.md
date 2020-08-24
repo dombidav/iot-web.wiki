@@ -72,7 +72,7 @@ http://iot-web.test/api/device?name=ut
 }
 ```
 
-### II. Get a device from the database by its Id (GET):
+### III. Get a device from the database by its Id (GET):
 http://iot-web.test/api/device/5f311667f82c0000b0007265
 
 #### Response:
@@ -89,7 +89,7 @@ http://iot-web.test/api/device/5f311667f82c0000b0007265
 }
 ```
 
-### III. Add a new device to the database (POST):
+### IV. Add a new device to the database (POST):
 http://iot-web.test/api/device
 
 #### Request:
@@ -115,7 +115,7 @@ http://iot-web.test/api/device
 }
 ```
 
-### IV. Edit existing device by its Id (PUT):
+### V. Edit existing device by its Id (PUT):
 http://iot-web.test/api/device/5f311667f82c0000b0007252
 
 #### Request:
@@ -141,7 +141,7 @@ http://iot-web.test/api/device/5f311667f82c0000b0007252
 }
 ```
 
-### V. Delete the device with the given Id from the database (DELETE):
+### VI. Delete the device with the given Id from the database (DELETE):
 http://iot-web.test/api/device/5f3111b0301c0000270018d5
 
 #### Response:
