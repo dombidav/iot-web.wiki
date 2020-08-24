@@ -1,5 +1,5 @@
 ### I. List all the devices from the database (GET): 
-http://iot-web.test/api/devices/fan
+http://iot-web.test/api/device
 
 #### Response:
 
@@ -7,24 +7,71 @@ http://iot-web.test/api/devices/fan
 {
     "data": [
         {
-            "_id": "5f2d4c6e854500001a006084",
-            "name": "Facilis odit amet.",
-            "category": "fan",
-            "updated_at": "2020-08-07T12:43:26.381000Z",
-            "created_at": "2020-08-07T12:43:26.381000Z"
+            "_id": "5f3b9d2f8935000019000572",
+            "name": "Quis ut enim.",
+            "category": "lock",
+            "timeout": 11,
+            "updated_at": "2020-08-18T09:19:43.972000Z",
+            "created_at": "2020-08-18T09:19:43.972000Z",
+            "aliveUntil": "2020-08-24T09:42:16.979360Z",
+            "isAlive": false
         },
         {
-            "_id": "5f2d4c6e854500001a006085",
-            "name": "Nihil corrupti non.",
-            "category": "fan",
-            "updated_at": "2020-08-07T12:43:26.382000Z",
-            "created_at": "2020-08-07T12:43:26.382000Z"
+            "_id": "5f3b9d2f8935000019000575",
+            "name": "Ullam omnis.",
+            "category": "lock",
+            "timeout": 28,
+            "updated_at": "2020-08-18T09:19:43.974000Z",
+            "created_at": "2020-08-18T09:19:43.974000Z",
+            "aliveUntil": "2020-08-24T09:41:59.979989Z",
+            "isAlive": false
+        },
+        {
+            "_id": "5f3b9d2f8935000019000576",
+            "name": "Sunt aut nostrum et.",
+            "category": "lock",
+            "timeout": 8,
+            "updated_at": "2020-08-18T09:19:43.974000Z",
+            "created_at": "2020-08-18T09:19:43.974000Z",
+            "aliveUntil": "2020-08-24T09:42:19.980179Z",
+            "isAlive": false
         },
      { } 
  ]
 }
 ```
- 
+### II. List all the devices with the given parameter(s) (GET):
+http://iot-web.test/api/device?name=ut
+
+#### Response:
+
+```json
+{
+    "data": [
+        {
+            "_id": "5f3b9d2f8935000019000572",
+            "name": "Quis ut enim.",
+            "category": "lock",
+            "timeout": 11,
+            "updated_at": "2020-08-18T09:19:43.972000Z",
+            "created_at": "2020-08-18T09:19:43.972000Z",
+            "aliveUntil": "2020-08-24T09:41:23.113250Z",
+            "isAlive": false
+        },
+        {
+            "_id": "5f3b9d2f8935000019000576",
+            "name": "Sunt aut nostrum et.",
+            "category": "lock",
+            "timeout": 8,
+            "updated_at": "2020-08-18T09:19:43.974000Z",
+            "created_at": "2020-08-18T09:19:43.974000Z",
+            "aliveUntil": "2020-08-24T09:41:26.113483Z",
+            "isAlive": false
+        }
+    ]
+}
+```
+
 ### II. Get a device from the database by its Id (GET):
 http://iot-web.test/api/device/5f311667f82c0000b0007265
 
