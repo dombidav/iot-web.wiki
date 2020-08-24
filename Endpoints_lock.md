@@ -26,7 +26,58 @@ http://iot-web.test/api/lock
 }
 ```
 
-### II. Get a lock from the database by its Id (GET):
+### II. List all the lock with the given parameter(s) (GET):
+http://iot-web.test/api/lock?timeout=25
+
+#### Response:
+
+```json
+{
+    "data": [
+        {
+            "_id": "5f3b9d308935000019000651",
+            "name": "Molestias aut nihil.",
+            "status": "Operational",
+            "timeout": 25,
+            "updated_at": "2020-08-18T09:19:44.180000Z",
+            "created_at": "2020-08-18T09:19:44.180000Z",
+            "group_ids": [
+                "5f3b9d2f89350000190005b2",
+                "5f3b9d3089350000190005b7",
+                "5f3b9d3089350000190005b8",
+                "5f3b9d3089350000190005bc",
+                "5f3b9d3089350000190005bf",
+                "5f3b9d3089350000190005c6",
+                "5f3b9d3089350000190005ca",
+                "5f3b9d3089350000190005cb"
+            ],
+            "aliveUntil": "2020-08-24T09:38:27.791052Z",
+            "isAlive": false
+        },
+        {
+            "_id": "5f3b9d308935000019000665",
+            "name": "Earum nostrum illum.",
+            "status": "Operational",
+            "timeout": 25,
+            "updated_at": "2020-08-18T09:19:44.186000Z",
+            "created_at": "2020-08-18T09:19:44.186000Z",
+            "group_ids": [
+                "5f3b9d2f89350000190005ae",
+                "5f3b9d2f89350000190005b1",
+                "5f3b9d2f89350000190005b2",
+                "5f3b9d2f89350000190005b3",
+                "5f3b9d3089350000190005bf",
+                "5f3b9d3089350000190005c0",
+                "5f3b9d3089350000190005c6"
+            ],
+            "aliveUntil": "2020-08-24T09:38:27.791311Z",
+            "isAlive": false
+        }
+    ]
+}
+```
+
+### III. Get a lock from the database by its Id (GET):
 http://iot-web.test/api/lock/5f3116a7005100009f002441
 
 #### Response:
@@ -48,7 +99,7 @@ http://iot-web.test/api/lock/5f3116a7005100009f002441
 ```
 
 
-### III. Add a new lock to the database (POST):
+### IV. Add a new lock to the database (POST):
 http://iot-web.test/api/lock
 
 #### Request:
@@ -72,7 +123,7 @@ http://iot-web.test/api/lock
 }
 ```
 
-### IV. Edit existing lock by its Id (PUT):
+### V. Edit existing lock by its Id (PUT):
 http://iot-web.test/api/lock/5f3116a7005100009f002443
 
 #### Request:
@@ -101,7 +152,7 @@ http://iot-web.test/api/lock/5f3116a7005100009f002443
 }
 ```
 
-### V. Delete the lock with the given Id from the database (DELETE):
+### VI. Delete the lock with the given Id from the database (DELETE):
 http://iot-web.test/api/lock/5f2d4c6e854500001a00615f
 
 #### Response:
