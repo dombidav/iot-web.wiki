@@ -2,6 +2,7 @@
 ### [Models](Models)
 ### [Controllers](Controllers)
 ### Endpoints, [examples](https://github.com/dombidav/iot-web/blob/master/doc/Route.postman_collection.json)
+* [User](Endpoints_user)
 * [Worker](Endpoints_worker)
 * [Lock](Endpoints_lock)
 * [Device](Endpoints_device)
