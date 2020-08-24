@@ -21,8 +21,62 @@ http://iot-web.test/api/group
   ]
 }
 ```
- 
-### II. Get a worker group from the database by its Id (GET):
+### II. List all the groups with the given parameter(s) (GET):
+http://iot-web.test/api/group?name=Reiciendis
+
+#### Response:
+```json 
+{
+    "data": [
+        {
+            "_id": "5f3b9d2f89350000190005ae",
+            "name": "Reiciendis nobis.",
+            "updated_at": "2020-08-18T09:19:43.997000Z",
+            "created_at": "2020-08-18T09:19:43.997000Z",
+            "worker_ids": [
+                "5f3b9d2f8935000019000597",
+                "5f3b9d2f893500001900059d",
+                "5f3b9d2f89350000190005ad",
+                "5f3b9d2f893500001900059b",
+                "5f3b9d2f89350000190005aa",
+                "5f3b9d2f8935000019000598",
+                "5f3b9d2f8935000019000592"
+            ],
+            "lock_ids": [
+                "5f3b9d308935000019000665",
+                "5f3b9d308935000019000655",
+                "5f3b9d308935000019000667",
+                "5f3b9d30893500001900065f",
+                "5f3b9d308935000019000654",
+                "5f3b9d30893500001900066a"
+            ]
+        },
+        {
+            "_id": "5f3b9d3089350000190005b7",
+            "name": "Reiciendis.",
+            "updated_at": "2020-08-18T09:19:44.000000Z",
+            "created_at": "2020-08-18T09:19:44.000000Z",
+            "worker_ids": [
+                "5f3b9d2f893500001900059b",
+                "5f3b9d2f893500001900059e",
+                "5f3b9d2f89350000190005a5",
+                "5f3b9d2f8935000019000598",
+                "5f3b9d2f89350000190005a3"
+            ],
+            "lock_ids": [
+                "5f3b9d308935000019000663",
+                "5f3b9d308935000019000651",
+                "5f3b9d308935000019000662",
+                "5f3b9d308935000019000655",
+                "5f3b9d30893500001900065c",
+                "5f3b9d308935000019000652"
+            ]
+        }
+    ]
+}
+```
+
+### III. Get a worker group from the database by its Id (GET):
 http://iot-web.test/api/group/5f31313d832e00009c002bfe
 
 #### Response:
@@ -63,7 +117,7 @@ http://iot-web.test/api/group/5f31313d832e00009c002bfe
 }
 ```
 
-### III. Add a new worker group to the database (POST):
+### IV. Add a new worker group to the database (POST):
 http://iot-web.test/api/group
 
 #### Request:
@@ -87,7 +141,7 @@ http://iot-web.test/api/group
 }
 ```
 
-### IV. Edit existing worker group by its Id (PUT):
+### V. Edit existing worker group by its Id (PUT):
 http://iot-web.test/api/group/5f3132cfb652000072000bc3
 
 #### Request:
@@ -110,6 +164,6 @@ http://iot-web.test/api/group/5f3132cfb652000072000bc3
 }
 ```
 
-### V. Delete the worker group with the given Id from the database (DELETE):
+### VI. Delete the worker group with the given Id from the database (DELETE):
 http://iot-web.test/api/group/5f3132cfb652000072000bc3
 
