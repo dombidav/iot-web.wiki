@@ -142,8 +142,20 @@ http://iot-web.test/api/device/5f311667f82c0000b0007252
 ```
 
 ### VI. Delete the device with the given Id from the database (DELETE):
-http://iot-web.test/api/device/5f3111b0301c0000270018d5
+http://iot-web.test/api/device/5f439e2e15720000f5001cfd
 
 #### Response:
-
-"Device deleted."
+```json
+{
+    "data": {
+        "_id": "5f439e2e15720000f5001cfd",
+        "name": "Nemo fuga culpa vel.",
+        "category": "other",
+        "timeout": 9,
+        "updated_at": "2020-08-24T11:02:06.238000Z",
+        "created_at": "2020-08-24T11:02:06.238000Z",
+        "aliveUntil": "2020-08-25T09:17:29.385284Z",
+        "isAlive": false
+    }
+}
+```
