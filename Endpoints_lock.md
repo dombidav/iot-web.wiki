@@ -106,7 +106,8 @@ http://iot-web.test/api/lock
 
 ```json
 {
- "name" : "A new lock" 
+    "name" : "A new lock",
+    "category": "other"
 }
 ```
 
@@ -116,9 +117,12 @@ http://iot-web.test/api/lock
 {
     "data": {
         "name": "A new lock",
-        "updated_at": "2020-08-10T09:11:14.620000Z",
-        "created_at": "2020-08-10T09:11:14.620000Z",
-        "_id": "5f310f32301c0000270018d4"
+        "status": null,
+        "updated_at": "2020-08-25T09:09:36.352000Z",
+        "created_at": "2020-08-25T09:09:36.352000Z",
+        "_id": "5f44d550c63d000073004dfe",
+        "aliveUntil": "2020-08-25T09:09:06.364079Z",
+        "isAlive": true
     }
 }
 ```
@@ -153,8 +157,20 @@ http://iot-web.test/api/lock/5f3116a7005100009f002443
 ```
 
 ### VI. Delete the lock with the given Id from the database (DELETE):
-http://iot-web.test/api/lock/5f2d4c6e854500001a00615f
+http://iot-web.test/api/lock/5f44d550c63d000073004dfe
 
 #### Response:
 
-"Lock deleted."
+```json
+{
+    "data": {
+        "_id": "5f44d550c63d000073004dfe",
+        "name": "A new lock",
+        "status": null,
+        "updated_at": "2020-08-25T09:09:36.352000Z",
+        "created_at": "2020-08-25T09:09:36.352000Z",
+        "aliveUntil": "2020-08-25T09:09:53.368222Z",
+        "isAlive": false
+    }
+}
+```
