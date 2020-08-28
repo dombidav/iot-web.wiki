@@ -58,8 +58,8 @@ http://iot-web.test/api/user
 ```json
 {
     "name": "XYZ user",
-    "email": "XYZ@gmail.com",
-    "password" : "xyzNew"
+    "email": "1234@gmail.com",
+    "password" : "xyzNew1234"
     
 }
 ```
@@ -69,12 +69,12 @@ http://iot-web.test/api/user
 {
     "data": {
         "name": "XYZ user",
-        "email": "XYZ@gmail.com",
-        "api-key": "89c06a-e80d5a-9cee95-4164fa-66ffb4-50307",
+        "email": "1234@gmail.com",
+        "ApiKey": "35ec68-907745-b0ada9-e69f21-857580-82373",
         "role": 2,
-        "updated_at": "2020-08-24T14:15:25.056000Z",
-        "created_at": "2020-08-24T14:15:25.056000Z",
-        "_id": "5f43cb7ddc110000ed006e26"
+        "updated_at": "2020-08-28T13:32:37.182000Z",
+        "created_at": "2020-08-28T13:32:37.182000Z",
+        "_id": "5f490775bf790000fc00706b"
     }
 }
 ```
