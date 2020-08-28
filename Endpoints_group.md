@@ -124,7 +124,7 @@ http://iot-web.test/api/group
 
 ```json
 {
-    "name" : "New group"
+    "name" : "New group xyz"
 }
 ```
 
@@ -133,7 +133,7 @@ http://iot-web.test/api/group
 ```json
 {
     "data": {
-        "name": "New group",
+        "name": "New group xyz",
         "updated_at": "2020-08-10T11:40:53.510000Z",
         "created_at": "2020-08-10T11:40:53.510000Z",
         "_id": "5f313245b652000072000bc2"
