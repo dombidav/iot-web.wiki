@@ -7,71 +7,53 @@ http://iot-web.test/api/lock
 {
     "data": [
         {
-            "_id": "5f439e2e15720000f5001dd8",
-            "name": "Magnam tempora ea.",
+            "_id": "5f48b7f663640000df0080c6",
+            "name": "Illo suscipit quis.",
+            "device_id": "DJtZaCkXvCrGP3YN",
             "status": "Operational",
-            "timeout": 10,
-            "updated_at": "2020-08-24T11:02:06.439000Z",
-            "created_at": "2020-08-24T11:02:06.439000Z",
+            "timeout": 13,
+            "updated_at": "2020-08-28T07:53:26.026000Z",
+            "created_at": "2020-08-28T07:53:26.026000Z",
             "group_ids": [
-                "5f439e2e15720000f5001d36",
-                "5f439e2e15720000f5001d37",
-                "5f439e2e15720000f5001d38",
-                "5f439e2e15720000f5001d39",
-                "5f439e2e15720000f5001d3b",
-                "5f439e2e15720000f5001d41",
-                "5f439e2e15720000f5001d49"
+                "5f48b7f563640000df00802b",
+                "5f48b7f563640000df008030",
+                "5f48b7f563640000df008037",
+                "5f48b7f563640000df00803e",
+                "5f48b7f563640000df008042",
+                "5f48b7f563640000df008043"
             ],
-            "aliveUntil": "2020-08-25T09:14:00.234093Z",
+            "aliveUntil": "2020-08-28T08:08:50.969884Z",
             "isAlive": false
         },
         {
-            "_id": "5f439e2e15720000f5001dda",
-            "name": "Quis beatae ipsa ad.",
+            "_id": "5f48b7f663640000df0080c7",
+            "name": "Itaque quis atque.",
+            "device_id": "ISj4NSuF3W5M9BuN",
             "status": "Operational",
-            "timeout": 7,
-            "updated_at": "2020-08-24T11:02:06.440000Z",
-            "created_at": "2020-08-24T11:02:06.440000Z",
+            "timeout": 15,
+            "updated_at": "2020-08-28T07:53:26.026000Z",
+            "created_at": "2020-08-28T07:53:26.026000Z",
             "group_ids": [
-                "5f439e2e15720000f5001d38",
-                "5f439e2e15720000f5001d3b",
-                "5f439e2e15720000f5001d3f",
-                "5f439e2e15720000f5001d41",
-                "5f439e2e15720000f5001d46",
-                "5f439e2e15720000f5001d51",
-                "5f439e2e15720000f5001d53"
+                "5f48b7f563640000df008026",
+                "5f48b7f563640000df008028",
+                "5f48b7f563640000df00802a",
+                "5f48b7f563640000df00802c",
+                "5f48b7f563640000df008030",
+                "5f48b7f563640000df008037",
+                "5f48b7f563640000df008038",
+                "5f48b7f563640000df00803a",
+                "5f48b7f563640000df00803f"
             ],
-            "aliveUntil": "2020-08-25T09:14:03.234538Z",
+            "aliveUntil": "2020-08-28T08:08:48.970129Z",
             "isAlive": false
         },
-        {
-            "_id": "5f439e2e15720000f5001ddb",
-            "name": "Doloremque quo eos.",
-            "status": "Operational",
-            "timeout": 10,
-            "updated_at": "2020-08-24T11:02:06.440000Z",
-            "created_at": "2020-08-24T11:02:06.440000Z",
-            "group_ids": [
-                "5f439e2e15720000f5001d36",
-                "5f439e2e15720000f5001d39",
-                "5f439e2e15720000f5001d3c",
-                "5f439e2e15720000f5001d3f",
-                "5f439e2e15720000f5001d44",
-                "5f439e2e15720000f5001d48",
-                "5f439e2e15720000f5001d4b",
-                "5f439e2e15720000f5001d4c",
-                "5f439e2e15720000f5001d4d"
-            ],
-            "aliveUntil": "2020-08-25T09:14:00.234753Z",
-            "isAlive": false
-        },
-       { }
-   ]
+   { }
+ ]
 }
 ```
 
 ### II. List all the lock with the given parameter(s) (GET):
-http://iot-web.test/api/lock?timeout=25
+http://iot-web.test/api/lock?timeout=20
 
 #### Response:
 
@@ -79,42 +61,27 @@ http://iot-web.test/api/lock?timeout=25
 {
     "data": [
         {
-            "_id": "5f3b9d308935000019000651",
-            "name": "Molestias aut nihil.",
+            "_id": "5f48b7f663640000df0080c9",
+            "name": "Dolores sit.",
+            "device_id": "rubj8q7wbAVp5we7",
             "status": "Operational",
-            "timeout": 25,
-            "updated_at": "2020-08-18T09:19:44.180000Z",
-            "created_at": "2020-08-18T09:19:44.180000Z",
+            "timeout": 20,
+            "updated_at": "2020-08-28T07:53:26.027000Z",
+            "created_at": "2020-08-28T07:53:26.027000Z",
             "group_ids": [
-                "5f3b9d2f89350000190005b2",
-                "5f3b9d3089350000190005b7",
-                "5f3b9d3089350000190005b8",
-                "5f3b9d3089350000190005bc",
-                "5f3b9d3089350000190005bf",
-                "5f3b9d3089350000190005c6",
-                "5f3b9d3089350000190005ca",
-                "5f3b9d3089350000190005cb"
+                "5f48b7f563640000df008026",
+                "5f48b7f563640000df008028",
+                "5f48b7f563640000df008029",
+                "5f48b7f563640000df00802e",
+                "5f48b7f563640000df00802f",
+                "5f48b7f563640000df008030",
+                "5f48b7f563640000df008034",
+                "5f48b7f563640000df00803d",
+                "5f48b7f563640000df008040",
+                "5f48b7f563640000df008041",
+                "5f48b7f563640000df008042"
             ],
-            "aliveUntil": "2020-08-24T09:38:27.791052Z",
-            "isAlive": false
-        },
-        {
-            "_id": "5f3b9d308935000019000665",
-            "name": "Earum nostrum illum.",
-            "status": "Operational",
-            "timeout": 25,
-            "updated_at": "2020-08-18T09:19:44.186000Z",
-            "created_at": "2020-08-18T09:19:44.186000Z",
-            "group_ids": [
-                "5f3b9d2f89350000190005ae",
-                "5f3b9d2f89350000190005b1",
-                "5f3b9d2f89350000190005b2",
-                "5f3b9d2f89350000190005b3",
-                "5f3b9d3089350000190005bf",
-                "5f3b9d3089350000190005c0",
-                "5f3b9d3089350000190005c6"
-            ],
-            "aliveUntil": "2020-08-24T09:38:27.791311Z",
+            "aliveUntil": "2020-08-28T08:11:09.419811Z",
             "isAlive": false
         }
     ]
@@ -122,26 +89,29 @@ http://iot-web.test/api/lock?timeout=25
 ```
 
 ### III. Get a lock from the database by its Id (GET):
-http://iot-web.test/api/lock/5f439e2e15720000f5001ddd
+http://iot-web.test/api/lock/DJtZaCkXvCrGP3YN
 
 #### Response:
 
 ```json
 {
     "data": {
-        "_id": "5f439e2e15720000f5001ddd",
-        "name": "Sint quaerat vero.",
+        "_id": "5f48b7f663640000df0080c6",
+        "name": "Illo suscipit quis.",
+        "device_id": "DJtZaCkXvCrGP3YN",
         "status": "Operational",
-        "timeout": 1,
-        "updated_at": "2020-08-24T11:02:06.441000Z",
-        "created_at": "2020-08-24T11:02:06.441000Z",
+        "timeout": 13,
+        "updated_at": "2020-08-28T07:53:26.026000Z",
+        "created_at": "2020-08-28T07:53:26.026000Z",
         "group_ids": [
-            "5f439e2e15720000f5001d3c",
-            "5f439e2e15720000f5001d40",
-            "5f439e2e15720000f5001d45",
-            "5f439e2e15720000f5001d4a"
+            "5f48b7f563640000df00802b",
+            "5f48b7f563640000df008030",
+            "5f48b7f563640000df008037",
+            "5f48b7f563640000df00803e",
+            "5f48b7f563640000df008042",
+            "5f48b7f563640000df008043"
         ],
-        "aliveUntil": "2020-08-25T09:15:27.543195Z",
+        "aliveUntil": "2020-08-28T08:09:10.850526Z",
         "isAlive": false
     }
 }
@@ -153,10 +123,8 @@ http://iot-web.test/api/lock
 
 #### Request:
 
-```json
 {
-    "name" : "A new lock",
-    "category": "other"
+    "device_id" : "ISj4NSuF3W5M9BuX"
 }
 ```
 
@@ -165,19 +133,20 @@ http://iot-web.test/api/lock
 ```json
 {
     "data": {
-        "name": "A new lock",
-        "status": null,
-        "updated_at": "2020-08-25T09:09:36.352000Z",
-        "created_at": "2020-08-25T09:09:36.352000Z",
-        "_id": "5f44d550c63d000073004dfe",
-        "aliveUntil": "2020-08-25T09:09:06.364079Z",
+        "device_id": "ISj4NSuF3W5M9BuX",
+        "name": "A4YO3AzhCCcWuJWT",
+        "status": "Operational",
+        "updated_at": "2020-08-28T08:30:45.484000Z",
+        "created_at": "2020-08-28T08:30:45.484000Z",
+        "_id": "5f48c0b5bf790000fc00705b",
+        "aliveUntil": "2020-08-28T08:30:15.494523Z",
         "isAlive": true
     }
 }
 ```
 
 ### V. Edit existing lock by its Id (PUT):
-http://iot-web.test/api/lock/5f439e2e15720000f5001ddd
+http://iot-web.test/api/lock/DJtZaCkXvCrGP3YN
 
 #### Request:
 
@@ -192,38 +161,54 @@ http://iot-web.test/api/lock/5f439e2e15720000f5001ddd
 ```json
 {
     "data": {
-        "_id": "5f439e2e15720000f5001ddd",
+        "_id": "5f48b7f663640000df0080c6",
         "name": "Updated name",
+        "device_id": "DJtZaCkXvCrGP3YN",
         "status": "Operational",
-        "timeout": 1,
-        "updated_at": "2020-08-25T09:16:11.400000Z",
-        "created_at": "2020-08-24T11:02:06.441000Z",
+        "timeout": 13,
+        "updated_at": "2020-08-28T08:23:52.048000Z",
+        "created_at": "2020-08-28T07:53:26.026000Z",
         "group_ids": [
-            "5f439e2e15720000f5001d3c",
-            "5f439e2e15720000f5001d40",
-            "5f439e2e15720000f5001d45",
-            "5f439e2e15720000f5001d4a"
+            "5f48b7f563640000df00802b",
+            "5f48b7f563640000df008030",
+            "5f48b7f563640000df008037",
+            "5f48b7f563640000df00803e",
+            "5f48b7f563640000df008042",
+            "5f48b7f563640000df008043"
         ],
-        "aliveUntil": "2020-08-25T09:16:10.408918Z",
+        "aliveUntil": "2020-08-28T08:23:39.058126Z",
         "isAlive": true
     }
 }
 ```
 
 ### VI. Delete the lock with the given Id from the database (DELETE):
-http://iot-web.test/api/lock/5f44d550c63d000073004dfe
+http://iot-web.test/api/lock/ISj4NSuF3W5M9BuN
 
 #### Response:
 
 ```json
 {
     "data": {
-        "_id": "5f44d550c63d000073004dfe",
-        "name": "A new lock",
-        "status": null,
-        "updated_at": "2020-08-25T09:09:36.352000Z",
-        "created_at": "2020-08-25T09:09:36.352000Z",
-        "aliveUntil": "2020-08-25T09:09:53.368222Z",
+        "_id": "5f48b7f663640000df0080c7",
+        "name": "Itaque quis atque.",
+        "device_id": "ISj4NSuF3W5M9BuN",
+        "status": "Operational",
+        "timeout": 15,
+        "updated_at": "2020-08-28T07:53:26.026000Z",
+        "created_at": "2020-08-28T07:53:26.026000Z",
+        "group_ids": [
+            "5f48b7f563640000df008026",
+            "5f48b7f563640000df008028",
+            "5f48b7f563640000df00802a",
+            "5f48b7f563640000df00802c",
+            "5f48b7f563640000df008030",
+            "5f48b7f563640000df008037",
+            "5f48b7f563640000df008038",
+            "5f48b7f563640000df00803a",
+            "5f48b7f563640000df00803f"
+        ],
+        "aliveUntil": "2020-08-28T08:22:20.318247Z",
         "isAlive": false
     }
 }
