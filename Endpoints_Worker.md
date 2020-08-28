@@ -9,7 +9,7 @@
         {
             "_id": "5f2d4c6e854500001a00609e",
             "name": "Deckow",
-            "RFID": "0502609191974420",
+            "worker_rfid": "0502609191974420",
             "updated_at": "2020-08-07T12:43:26.390000Z",
             "created_at": "2020-08-07T12:43:26.390000Z",
             "worker_group_ids": [
@@ -38,7 +38,7 @@ http://iot-web.test/api/worker?name=Corwin
         {
             "_id": "5f3b9d2f8935000019000590",
             "name": "Corwin",
-            "RFID": "1423479731611073",
+            "worker_rfid": "1423479731611073",
             "updated_at": "2020-08-18T09:19:43.986000Z",
             "created_at": "2020-08-18T09:19:43.986000Z",
             "group_ids": [
@@ -64,7 +64,7 @@ http://iot-web.test/api/worker/5f311667f82c0000b000726e
     "data": {
         "_id": "5f311667f82c0000b000726e",
         "name": "Larson",
-        "RFID": "8699816395477568",
+        "worker_rfid": "8699816395477568",
         "updated_at": "2020-08-10T09:41:59.813000Z",
         "created_at": "2020-08-10T09:41:59.813000Z",
         "group_ids": [
@@ -82,7 +82,7 @@ http://iot-web.test/api/worker
 ```json
 { 
 "name" : "Xy", 
-"rfid" : "0000000000000000"
+"worker_rfid" : "0000000000000000"
 }
 ```
 
@@ -91,11 +91,11 @@ http://iot-web.test/api/worker
 ```json
 {
     "data": {
-        "name": "Xy",
-        "rfid": "0000000000000000",
-        "updated_at": "2020-08-10T09:00:52.603000Z",
-        "created_at": "2020-08-10T09:00:52.603000Z",
-        "_id": "5f310cc4301c0000270018d3"
+        "name": "Someone",
+        "worker_rfid": "0000000000000000",
+        "updated_at": "2020-08-28T08:35:20.526000Z",
+        "created_at": "2020-08-28T08:35:20.526000Z",
+        "_id": "5f48c1c8bf790000fc00705d"
     }
 }
 ```
@@ -118,7 +118,7 @@ http://iot-web.test/api/worker/5f310cc4301c0000270018d3
     "data": {
         "_id": "5f310cc4301c0000270018d3",
         "name": "Updated name",
-        "rfid": 0000000000000000,
+        "worker_rfid": 0000000000000000,
         "updated_at": "2020-08-10T09:02:10.742000Z",
         "created_at": "2020-08-10T09:00:52.603000Z"
     }
@@ -135,7 +135,7 @@ http://iot-web.test/api/worker/5f2d4c6e854500001a0060a0
     "data": {
         "_id": "5f2d4c6e854500001a0060a0",
         "name": "Jones",
-        "RFID": "4281694829719245",
+        "worker_rfid": "4281694829719245",
         "updated_at": "2020-08-07T12:43:26.391000Z",
         "created_at": "2020-08-07T12:43:26.391000Z",
         "worker_group_ids": [
